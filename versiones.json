@@ -1,8 +1,8 @@
 {
-  "version": "0.9.5",
-  "url": "https://github.com/alejoam85/Rixse_PDF_Distribution/releases/download/v0.9.5-beta/Rixse_PDF_.Beta._v0.9.5.exe",
-  "notas": "<h3>Rixse PDF (Beta) v0.9.5</h3><p>Nuevos motores de seguridad documental y redimensionamiento, optimización de interfaz y mejoras de rendimiento.</p>",
-  "sha256": "2813D187CA66507E2C36BEBBF4B389B72C22CC6A6454A7B8E141A84934E37572",
+  "version": "0.9.6",
+  "url": "https://github.com/alejoam85/Rixse_PDF_Distribution/releases/download/v0.9.6-beta/Rixse_PDF_.Beta._v0.9.6.exe",
+  "notas": "<h3>Rixse PDF (Beta) v0.9.6</h3><p>Reorganización modular integral de la arquitectura interna, mejoras de estabilidad y optimización general del sistema.</p>",
+  "sha256": "37A22D8084E8502197C28D3359D70B08A4E1067BE6C4CBCC2550237D9892642E",
   "equipos_autorizados": [
     "*"
   ]
