@@ -1,8 +1,8 @@
 {
-  "version": "0.9.7",
-  "url": "https://github.com/alejoam85/Rixse_PDF_Distribution/releases/download/v0.9.7-beta/Rixse_PDF_.Beta._v0.9.7.exe",
-  "notas": "<h3>Rixse PDF (Beta) v0.9.7</h3><p>Nueva compilación oficial con mejoras recientes, optimización y correcciones de estabilidad.</p>",
-  "sha256": "9084ECA8C5199F7DEBB52B1FE68CE0E22717C2F110F605F0891112BCB7F31A94",
+  "version": "0.9.8",
+  "url": "https://github.com/alejoam85/Rixse_PDF_Distribution/releases/download/v0.9.8-beta/Rixse_PDF_.Beta._v0.9.8.exe",
+  "notas": "<h3>Rixse PDF (Beta) v0.9.8</h3><p>Blindaje criptográfico asimétrico Ed25519 (Nivel 2) con compatibilidad legada, endurecimiento PE32+ y mejoras generales de estabilidad.</p>",
+  "sha256": "011BBB99D1505DC7FD7626CDEB7AC977F930633B5BBC3400B8FBEF926DAECECC",
   "equipos_autorizados": [
     "*"
   ]
