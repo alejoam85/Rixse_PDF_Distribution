@@ -1,9 +1,9 @@
 {
-  "version": "0.9.9",
-  "url": "https://github.com/alejoam85/Rixse_PDF_Distribution/releases/download/v0.9.9-beta/Rixse_PDF_.Beta._v0.9.9.exe",
-  "notas": "<h3>Rixse PDF (Beta) v0.9.9</h3><p>Firma criptográfica Ed25519 obligatoria para manifiestos de actualización, validación SHA-256 fail-closed y mejoras generales de seguridad.</p>",
-  "sha256": "648D3F5151ABBFD741E9252D09284D701724A75FE3625A9A0F184CE224BDEB18",
-  "firma_ed25519": "a4e9ce16e0ab6abf0e3bce32930e39f26df842eaf150cb1e2a037ff55ee8dac43a42c7687284a5267a15fc7d04c5be64b7166aab3c9f196630c09fbc0bae9709",
+  "version": "0.90.0",
+  "url": "https://github.com/alejoam85/Rixse_PDF_Distribution/releases/download/v0.90.0-beta/Rixse_PDF_.Beta._v0.90.0.exe",
+  "notas": "<h3>Rixse PDF (Beta) v0.90.0</h3><p>Hito Pre-v1.0: blindaje atómico y de concurrencia, validación avanzada ETSI/PAdES-LTV, fluidez de edición a 60 FPS, lápiz Bézier centrípeto, arquitectura modular desacoplada y suite CTest 25/25 aprobada.</p>",
+  "sha256": "8264B6CFA1D49C6ABDD4C6F49542D1AAC92987A337E3B89DD5C2FE115C45C090",
+  "firma_ed25519": "85862812e9066b6013f2e2fe371d2ff74a3e812dca10620151f2c24b4464d74867b280635e2ab214e97d5532565f9479e21ea363656856539f7bbdc51be46500",
   "equipos_autorizados": [
     "*"
   ]
